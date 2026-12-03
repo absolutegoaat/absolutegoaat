@@ -1,4 +1,3 @@
-## Tech Stack  
 **Languages:**  
 C#, Python, HTML, CSS, JavaScript, Batch, C/C++, and Assembly (for reverse engineering and system analysis)
 
